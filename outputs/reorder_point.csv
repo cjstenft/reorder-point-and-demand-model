@@ -1,0 +1,2 @@
+sku,mean_daily_demand,std_daily_demand,z_score,lead_time_days,service_level,lead_time_demand,safety_stock,reorder_point,bootstrap_window_days,bootstrap_n_samples,bootstrap_n_available_windows,bootstrap_percentile,bootstrap_mean,bootstrap_std,empirical_safety_stock,empirical_reorder_point
+85123A,102.74444444444444,154.6128591183284,1.6448536269514722,7,0.95,719.2111111111111,672.8556260045925,1392.0667371157037,7,10000,84,95.0,708.286,413.55621054208314,988.7888888888889,1708.0

@@ -1,0 +1,14 @@
+# Raw dataset (~43MB) - reproducible via the curl command in README.md
+data/online_retail.csv
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local Claude Code settings
+.claude/
